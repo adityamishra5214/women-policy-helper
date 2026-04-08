@@ -1,0 +1,14 @@
+langchain
+langchain-core
+langchain-text-splitters
+langchain-ollama
+langchain-community
+sentence-transformers
+faiss-cpu
+pypdf
+fastapi
+uvicorn
+pydantic
+streamlit
+python-dotenv
+numpy
